@@ -49,35 +49,35 @@
 
 <div align="center">
 <img src="https://github.com/DIYZi/AQM/blob/main/images/WeAct.jpg"/>
-<<br><br>
+<br><br>
 </div>
 
 [![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005007133350270.html) <sup>**- WeAct 4,2-дюймовый черно-белый E-ink модуль**</sup>
 
 <div align="center">
 <img src="https://github.com/DIYZi/AQM/blob/main/images/SCD40.jpg"/>
-<<br><br>
+<br><br>
 </div>
 
 [![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008725086430.html) <sup>**- SCD40 Модуль датчика углекислого газа**</sup>
 
 <div align="center">
 <img src="https://github.com/DIYZi/AQM/blob/main/images/SGP40.jpg"/>
-<<br><br>
+<br><br>
 </div>
 
 [![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008380047927.html) <sup>**- SGP40 Модуль датчика органических частиц VOC**</sup>
 
 <div align="center">
 <img src="https://github.com/DIYZi/AQM/blob/main/images/BME280.jpg"/>
-<<br><br>
+<br><br>
 </div>
 
-[![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008531682547.html) <sup>**- BME280 Модуль датчика температуры/влажности/давления воздуха **</sup>
+[![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008531682547.html) <sup>**- BME280 Модуль датчика температуры/влажности/давления воздуха**</sup>
 
 <div align="center">
 <img src="https://github.com/DIYZi/AQM/blob/main/images/BH1750.jpg"/>
-<<br><br>
+<br><br>
 </div>
 
 [![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008278373978.html) <sup>**- Модуль освещенности BH1750**</sup>
