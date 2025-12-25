@@ -1,6 +1,6 @@
 # Zigbee монитор качества воздуха AQM V1.3
 
-![AQM](https://github.com/DIYZi/AQM/blob/main/images/AQM.jpg)
+![AQM](https://github.com/DIYZi/ZTU_AQM/blob/main/images/AQM.jpg)
 
 Монитор качества воздуха AQM, разработан исключительно для приблизительной оценки содержания вредных веществ в помещениях где мы находимся!!!
 
@@ -23,12 +23,12 @@
 * сердцем монитора является MCU от компании Tuya модель [***"ZTU"***](https://developer.tuya.com/en/docs/iot/ztu-module-datasheet?id=Ka45nl4ywgabp), на чипе TLSR8258F1KET32 фирмы Telink
 
 <div align="center">
-<img src="https://github.com/DIYZi/AQM/blob/main/images/AQM_PCB.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/AQM_PCB.jpg"/>
 <br>
 
 **вот такой внешний вид моего нового релиза платы**
 
-<img src="https://github.com/DIYZi/AQM/blob/main/images/AQM_PCB_3D.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/AQM_PCB_3D.jpg"/>
 <br><br>
 </div>
 Основные отличия релизов:
@@ -48,49 +48,49 @@
 Для самостоятельной сборки монитора (кроме собранной платы) требуется приобрести E-ink экран и 4 сенсора:
 
 <div align="center">
-<img src="https://github.com/DIYZi/AQM/blob/main/images/WeAct.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/WeAct.jpg"/>
 <br><br>
 </div>
 
 [![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005007133350270.html) <sup>**- WeAct 4,2-дюймовый черно-белый E-ink модуль**</sup>
 
 <div align="center">
-<img src="https://github.com/DIYZi/AQM/blob/main/images/SCD40.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/SCD40.jpg"/>
 <br><br>
 </div>
 
 [![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008725086430.html) <sup>**- SCD40 Модуль датчика углекислого газа**</sup>
 
 <div align="center">
-<img src="https://github.com/DIYZi/AQM/blob/main/images/SGP40.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/SGP40.jpg"/>
 <br><br>
 </div>
 
 [![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008380047927.html) <sup>**- SGP40 Модуль датчика органических частиц VOC**</sup>
 
 <div align="center">
-<img src="https://github.com/DIYZi/AQM/blob/main/images/BME280.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/BME280.jpg"/>
 <br><br>
 </div>
 
 [![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008531682547.html) <sup>**- BME280 Модуль датчика температуры/влажности/давления воздуха**</sup>
 
 <div align="center">
-<img src="https://github.com/DIYZi/AQM/blob/main/images/BH1750.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/BH1750.jpg"/>
 <br><br>
 </div>
 
 [![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008278373978.html) <sup>**- Модуль освещенности BH1750**</sup>
 
 <div align="center">
-<img src="https://github.com/DIYZi/AQM/blob/main/images/AQM_SENS.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/AQM_SENS.jpg"/>
 <br><br>
 </div>
 
 На сенсорах BH1750/SGP40/BME280 установлен [***LDO 3.3V***](https://www.lcsc.com/datasheet/C5252899.pdf), для исключения ненужных источников тепла, рекомендую удалить их на всех модулях и заменить перемычкой, как это сделано видно на модуле BH1750 (фото выше).
 
 <div align="center">
-<img src="https://github.com/DIYZi/AQM/blob/main/images/AQM_INK.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/AQM_INK.jpg"/>
 <br><br>
 </div>
 
@@ -99,12 +99,12 @@
 ## Корпуса монитора и уличного внешнего датчика
 
 <div align="center">
-<img src="https://github.com/DIYZi/AQM/blob/main/images/AQM_case.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/AQM_case.jpg"/>
 <br>
 
 **Корпус монитора разработан с учетом простой печати без поддержек**
 
-<img src="https://github.com/DIYZi/AQM/blob/main/images/AQM_ALL.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/AQM_ALL.jpg"/>
 <br><br>
 </div>
 
@@ -132,11 +132,11 @@
 * [***HOMEd***](https://wiki.homed.dev/page/HOMEd)
 
 <div align="center">
-<img src="https://github.com/DIYZi/AQM/blob/main/images/AQM_Z2M-1.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/AQM_Z2M-1.jpg"/>
 <br>
-<img src="https://github.com/DIYZi/AQM/blob/main/images/AQM_Z2M-2.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/AQM_Z2M-2.jpg"/>
 <br>
-<img src="https://github.com/DIYZi/AQM/blob/main/images/AQM_HOMED.jpg"/>
+<img src="https://github.com/DIYZi/ZTU_AQM/blob/main/images/AQM_HOMED.jpg"/>
 <br>
 </div>
 
@@ -144,7 +144,7 @@
 
 [![AQM_V1](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://www.youtube.com/watch?v=AZQebhlUAYw&t)  <sup>**- подробное видео о первом релизе устройстве от популярного блогера SGH**</sup>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/AQM/tree/main/files) <sup>**- Gerber/BOM/Schematic/3D-case для всех кто желает самостоятельно изготовить этот устройство**</sup>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/ZTU_AQM/tree/main/files) <sup>**- Gerber/BOM/Schematic/3D-case для всех кто желает самостоятельно изготовить этот устройство**</sup>
 
 [![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/AQM) <sup>**- Full open source project on EasyEDA**</sup>
  
@@ -156,7 +156,7 @@
 
 [![ZigБазарим](https://img.shields.io/badge/Болталка-FF0000?logo=zigbee&logoColor=FF0000&labelColor=white&color=FF0000)](https://t.me/ZigBazarim) <sup>**- Обсудить любые DIY Zigbee устройства**</sup>
 
-[**Вернуться в начало**](https://github.com/DIYZi/AQM/wiki)
+[**Вернуться в начало**](https://github.com/DIYZi/ZTU_AQM/wiki)
 
 > [!NOTE]
 > Большая просьба, если Вы увидели ошибку или неточность в этом описании, сообщите [***мне***](https://t.me/Novgorod_DIYZi) о ней!
